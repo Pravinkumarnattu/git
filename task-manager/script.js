@@ -1,5 +1,6 @@
 const addTaskInput = document.getElementById("add-task-input");
 const addTaskButton = document.getElementById("add-task-button");
+const deleteTaskButton = document.getElementById("delete-task-button");
 
 const tasksList = [];
 
@@ -11,4 +12,8 @@ addTaskButton.addEventListener("click", () => {
   addTaskInput.value = "";
 });
 
-let number = 1;
+deleteTaskButton.addEventListener("click", () => {
+  if (tasksList.length > 0) {
+    tasksList = [];
+  }
+});
