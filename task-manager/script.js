@@ -11,3 +11,4 @@ addTaskButton.addEventListener("click", () => {
   addTaskInput.value = "";
 });
 
+let number = 0;
