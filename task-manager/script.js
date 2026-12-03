@@ -17,4 +17,4 @@ deleteTaskButton.addEventListener("click", () => {
     tasksList = [];
   }
 });
-let number = 2;
+let number = 1;
