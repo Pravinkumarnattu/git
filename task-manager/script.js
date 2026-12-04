@@ -14,7 +14,7 @@ addTaskButton.addEventListener("click", () => {
 
 deleteTaskButton.addEventListener("click", () => {
   if (tasksList.length > 0) {
-    tasksList = [];
+    tasksList.length = 0;
   }
 });
 let number = 1;
