@@ -8,6 +8,8 @@ addTaskButton.addEventListener("click", () => {
   const taskText = addTaskInput.value.trim();
   if (taskText !== "") {
     tasksList.push(taskText);
+  } else {
+    alert("");
   }
   addTaskInput.value = "";
 });
